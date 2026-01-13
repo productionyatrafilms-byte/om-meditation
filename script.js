@@ -12,7 +12,8 @@ const volIcon = document.getElementById("volIcon");
 // const settingsBtn = document.getElementById("settingsBtn");
 // const qualityMenu = document.getElementById("qualityMenu");
 // const qualityOptions = document.querySelectorAll(".quality-option");
-// https://youtu.be/182JTFErO_o?si=XtH0-xXd03I-_EmS
+// https://youtu.be/Q4YOJDJG0KQ?si=foXNZtUbuGF3Sojt
+// https://youtu.be/7tNVI2DVbJM?si=N7L4gIyIYrxUfrOe
 
 // Load YouTube API
 const tag = document.createElement("script");
@@ -24,7 +25,7 @@ function onYouTubeIframeAPIReady() {
   player = new YT.Player("ytPlayer", {
     height: "100%",
     width: "100%",
-    videoId: "XT1lIdTltiI",
+    videoId: "Q4YOJDJG0KQ",
     playerVars: {
       autoplay: 1,
       controls: 0,
@@ -183,9 +184,9 @@ function updateButtonStyles(selectedLang) {
 function updateText(language) {
   const h1 = document.querySelector("nav h1");
   const fallbacks = {
-    English: "Aarti",
-    Hindi: "आरती",
-    Gujrati: "આરતી",
+    English: "Om Meditation",
+    Hindi: "ॐ ध्यान",
+    Gujrati: "ઓમ ધ્યાન",
   };
 
   fetch("new1/json/data.json")
